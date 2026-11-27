@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07090e">
+  <title>ride-hailing system</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="grid-bg">
+  <main class="app">
+
+    <header class="topbar">
+      <div>
+        <h1 class="brand">ride-hailing system<span></span></h1>
+        <p class="tagline font-mono">Ride dispatch simulation</p>
+      </div>
+      <div id="statusPill" class="pill font-mono">Idle</div>
+    </header>
+
+    <section class="card neon-blue-glow" aria-labelledby="bookTitle">
+      <h2 id="bookTitle" class="card-title">Book a ride</h2>
+
+      <label class="field">
+        <span class="field-label font-mono">Pickup</span>
+        <select id="pickup"></select>
+      </label>
+
+      <label class="field">
+        <span class="field-label font-mono">Drop-off</span>
+        <select id="dropoff"></select>
+      </label>
+
+      <div class="field">
+        <span class="field-label font-mono">Vehicle</span>
+        <div class="seg" id="vehicleSeg">
+          <button type="button" class="seg-btn active" data-vehicle="Motorcycle">Motorcycle</button>
+          <button type="button" class="seg-btn" data-vehicle="Car">Car</button>
+        </div>
+      </div>
+
+      <p id="estimate" class="estimate font-mono"></p>
+
+      <div class="btn-row">
+        <button type="button" id="bookBtn" class="btn primary">Book Ride</button>
+        <button type="button" id="cancelBtn" class="btn danger" disabled>Cancel</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="liveTitle">
+      <h2 id="liveTitle" class="card-title">Live trip</h2>
+      <svg id="map" viewBox="0 0 300 180" role="img" aria-label="Map of pickup, drop-off and driver positions"></svg>
+      <p id="rideInfo" class="ride-info font-mono">No active ride. Choose a pickup and drop-off, then book.</p>
+      <ol id="steps" class="steps font-mono">
+        <li data-step="REQUESTED">Requested</li>
+        <li data-step="ASSIGNED">Driver on the way</li>
+        <li data-step="ARRIVED">Driver arrived</li>
+        <li data-step="IN_PROGRESS">Trip in progress</li>
+        <li data-step="COMPLETED">Completed</li>
+      </ol>
+    </section>
+
+    <section class="card" aria-labelledby="histTitle">
+      <h2 id="histTitle" class="card-title">Trip history</h2>
+      <ul id="history" class="history font-mono">
+        <li class="muted">No trips yet.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="logTitle">
+      <h2 id="logTitle" class="card-title">STDOUT TERMINAL LOGS</h2>
+      <pre id="terminal" class="terminal font-mono"></pre>
+    </section>
+
+  </main>
+
+  <script src="js/models.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

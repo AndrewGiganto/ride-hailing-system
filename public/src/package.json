@@ -1,0 +1,9 @@
+{
+  "name": "veloce-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VELOCE.OS ride-hailing simulation",
+  "scripts": {
+    "serve": "npx serve public"
+  }
+}
