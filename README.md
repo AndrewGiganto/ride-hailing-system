@@ -43,6 +43,7 @@ Booking a ride involves two people with different needs: a **customer** who want
 - Live fare and distance estimate before booking
 - Live ride card: map, rider details, status steps, and ETA countdown
 - Trip history
+- Cancel a ride (a ₱20 fee applies if a rider was already on the way)
 
 **Rider**
 - Go online or offline and set current location
