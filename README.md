@@ -28,7 +28,7 @@ Booking a ride involves two people with different needs: a **customer** who want
 |---|---|
 | **Full Name** | Andrew Mathew Giganto |
 | **Course** | MIT |
-| **Year and Section** | 1st Year, [Section] |
+| **Year and Section** | 1st Year, |
 
 ## Features
 
