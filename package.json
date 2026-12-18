@@ -1,4 +1,13 @@
 {
+  "name": "ride-hailing-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ride-hailing simulation with role-based accounts, booking and dispatch",
+  "scripts": {
+    "serve": "npx serve public",
+    "sync": "npx cap sync android",
+    "android": "npx cap open android"
+  },
   "dependencies": {
     "@capacitor/android": "^8.6.3",
     "@capacitor/cli": "^8.6.3",

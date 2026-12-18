@@ -12,69 +12,161 @@
 
     <header class="topbar">
       <div>
-        <h1 class="brand">ride-hailing system<span></span></h1>
+        <h1 class="brand">ride-hailing <span>system</span></h1>
         <p class="tagline font-mono">Ride dispatch simulation</p>
       </div>
-      <div id="statusPill" class="pill font-mono">Idle</div>
+      <div class="user-box">
+        <div id="userChip" class="pill font-mono" hidden></div>
+        <button type="button" id="logoutBtn" class="link-btn font-mono" hidden>Log out</button>
+      </div>
     </header>
 
-    <section class="card neon-blue-glow" aria-labelledby="bookTitle">
-      <h2 id="bookTitle" class="card-title">Book a ride</h2>
+    <!-- ===================== LOG IN / SIGN UP ===================== -->
+    <section id="authView" class="card neon-blue-glow">
+      <div class="seg" id="authTabs">
+        <button type="button" class="seg-btn active" data-auth="login">Log in</button>
+        <button type="button" class="seg-btn" data-auth="signup">Sign up</button>
+      </div>
 
-      <label class="field">
-        <span class="field-label font-mono">Pickup</span>
-        <select id="pickup"></select>
-      </label>
+      <div id="loginForm" class="auth-form">
+        <label class="field">
+          <span class="field-label font-mono">Phone number</span>
+          <input id="loginPhone" type="tel" inputmode="numeric" autocomplete="off" placeholder="09123456789">
+        </label>
+        <label class="field">
+          <span class="field-label font-mono">Password</span>
+          <input id="loginPass" type="password" autocomplete="off" placeholder="Password">
+        </label>
+        <button type="button" id="loginBtn" class="btn primary full">Log in</button>
+      </div>
 
-      <label class="field">
-        <span class="field-label font-mono">Drop-off</span>
-        <select id="dropoff"></select>
-      </label>
-
-      <div class="field">
-        <span class="field-label font-mono">Vehicle</span>
-        <div class="seg" id="vehicleSeg">
-          <button type="button" class="seg-btn active" data-vehicle="Motorcycle">Motorcycle</button>
-          <button type="button" class="seg-btn" data-vehicle="Car">Car</button>
+      <div id="signupForm" class="auth-form" hidden>
+        <div class="field">
+          <span class="field-label font-mono">I am a</span>
+          <div class="seg" id="roleSeg">
+            <button type="button" class="seg-btn active" data-role="Customer">Customer</button>
+            <button type="button" class="seg-btn" data-role="Rider">Rider</button>
+          </div>
         </div>
+        <label class="field">
+          <span class="field-label font-mono">Full name</span>
+          <input id="suName" type="text" autocomplete="off" placeholder="Juan Dela Cruz">
+        </label>
+        <label class="field">
+          <span class="field-label font-mono">Phone number</span>
+          <input id="suPhone" type="tel" inputmode="numeric" autocomplete="off" placeholder="09123456789">
+        </label>
+        <label class="field">
+          <span class="field-label font-mono">Password (4+ characters)</span>
+          <input id="suPass" type="password" autocomplete="off" placeholder="Password">
+        </label>
+        <div id="riderFields" hidden>
+          <label class="field">
+            <span class="field-label font-mono">Vehicle type</span>
+            <select id="suVType">
+              <option value="Motorcycle">Motorcycle</option>
+              <option value="Car">Car</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label font-mono">Vehicle model and plate</span>
+            <input id="suVDetails" type="text" autocomplete="off" placeholder="Honda Click 125i (ABC-1234)">
+          </label>
+        </div>
+        <button type="button" id="signupBtn" class="btn primary full">Create account</button>
       </div>
 
-      <p id="estimate" class="estimate font-mono"></p>
-
-      <div class="btn-row">
-        <button type="button" id="bookBtn" class="btn primary">Book Ride</button>
-        <button type="button" id="cancelBtn" class="btn danger" disabled>Cancel</button>
-      </div>
+      <p id="authMsg" class="msg font-mono"></p>
     </section>
 
-    <section class="card" aria-labelledby="liveTitle">
-      <h2 id="liveTitle" class="card-title">Live trip</h2>
-      <svg id="map" viewBox="0 0 300 180" role="img" aria-label="Map of pickup, drop-off and driver positions"></svg>
-      <p id="rideInfo" class="ride-info font-mono">No active ride. Choose a pickup and drop-off, then book.</p>
-      <ol id="steps" class="steps font-mono">
-        <li data-step="REQUESTED">Requested</li>
-        <li data-step="ASSIGNED">Driver on the way</li>
-        <li data-step="ARRIVED">Driver arrived</li>
-        <li data-step="IN_PROGRESS">Trip in progress</li>
-        <li data-step="COMPLETED">Completed</li>
-      </ol>
-    </section>
+    <!-- ===================== CUSTOMER ===================== -->
+    <div id="customerView" class="view" hidden>
 
-    <section class="card" aria-labelledby="histTitle">
-      <h2 id="histTitle" class="card-title">Trip history</h2>
-      <ul id="history" class="history font-mono">
-        <li class="muted">No trips yet.</li>
-      </ul>
-    </section>
+      <section id="bookCard" class="card neon-blue-glow">
+        <h2 class="card-title">Book a ride</h2>
+        <label class="field">
+          <span class="field-label font-mono">Pickup</span>
+          <select id="pickup"></select>
+        </label>
+        <label class="field">
+          <span class="field-label font-mono">Drop-off</span>
+          <select id="dropoff"></select>
+        </label>
+        <div class="field">
+          <span class="field-label font-mono">Vehicle</span>
+          <div class="seg" id="vehicleSeg">
+            <button type="button" class="seg-btn active" data-vehicle="Motorcycle">Motorcycle</button>
+            <button type="button" class="seg-btn" data-vehicle="Car">Car</button>
+          </div>
+        </div>
+        <p id="estimate" class="estimate font-mono"></p>
+        <button type="button" id="bookBtn" class="btn primary full">Book Ride</button>
+      </section>
 
-    <section class="card" aria-labelledby="logTitle">
-      <h2 id="logTitle" class="card-title">STDOUT TERMINAL LOGS</h2>
-      <pre id="terminal" class="terminal font-mono"></pre>
-    </section>
+      <section id="custRideCard" class="card neon-blue-glow" hidden>
+        <h2 class="card-title">Your ride</h2>
+        <svg id="rcMap" class="map" viewBox="0 0 300 180" role="img" aria-label="Map of pickup, drop-off and rider"></svg>
+          <p class="legend font-mono">Arrow: rider | Ring: pickup | Red dot: drop-off</p>
+        <p id="rcEta" class="eta font-mono"></p>
+        <p id="rcInfo" class="ride-info font-mono"></p>
+        <ol id="rcSteps" class="steps font-mono"></ol>
+        <div class="btn-row">
+          <button type="button" id="rcCancel" class="btn danger">Cancel ride</button>
+          <button type="button" id="rcDone" class="btn primary" hidden>Done</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Trip history</h2>
+        <ul id="custHistory" class="history font-mono"></ul>
+      </section>
+    </div>
+
+    <!-- ===================== RIDER ===================== -->
+    <div id="riderView" class="view" hidden>
+
+      <section class="card neon-blue-glow">
+        <h2 class="card-title">Rider dashboard</h2>
+        <p id="riderSummary" class="ride-info font-mono"></p>
+        <label class="field">
+          <span class="field-label font-mono">My location</span>
+          <select id="riderLoc"></select>
+        </label>
+        <button type="button" id="onlineBtn" class="btn primary full">Go online</button>
+      </section>
+
+      <section id="queueCard" class="card">
+        <h2 class="card-title">Incoming bookings</h2>
+        <p id="queueNote" class="muted font-mono note"></p>
+        <div id="queueList"></div>
+      </section>
+
+      <section id="activeCard" class="card neon-blue-glow" hidden>
+        <h2 class="card-title">Active passenger</h2>
+        <svg id="actMap" class="map" viewBox="0 0 300 180" role="img" aria-label="Map of pickup, drop-off and your position"></svg>
+        <p class="legend font-mono">Arrow: rider | Ring: pickup | Red dot: drop-off</p>
+        <p id="actEta" class="eta font-mono"></p>
+        <p id="actInfo" class="ride-info font-mono"></p>
+        <ol id="actSteps" class="steps font-mono"></ol>
+        <div class="btn-row">
+          <button type="button" id="actPrimary" class="btn primary"></button>
+          <button type="button" id="actCancel" class="btn danger">Cancel trip</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Trip history</h2>
+        <ul id="riderHistory" class="history font-mono"></ul>
+      </section>
+    </div>
+
 
   </main>
 
+  <div id="toast" class="toast font-mono" hidden></div>
+
   <script src="js/models.js"></script>
+  <script src="js/store.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

@@ -96,8 +96,9 @@ class Driver extends User {
     this.isAvailable = false;
     logStdout(`Driver ${this._name} accepted the ride.`);
   }
-  cancel_trip(ride) {
+    cancel_trip(ride) {
     logStdout(`Driver ${this._name} cancelled the ride.`);
+    return ride.cancel_trip("Cancelled by rider", false);
   }
   set_available(status) {
     this.isAvailable = status;
@@ -150,12 +151,12 @@ class Ride {
     this.driver.set_available(true);
     return true;
   }
-  cancel_trip(reason) {
+    cancel_trip(reason, byCustomer = true) {
     const driverWasOnTheWay =
       this.driver !== null &&
       (this.status === RideStatus.ASSIGNED || this.status === RideStatus.ARRIVED);
     if (!this._go(RideStatus.CANCELLED)) return false;
-    if (driverWasOnTheWay) {
+    if (driverWasOnTheWay && byCustomer) {
       this.cancelFee = CANCEL_FEE;
       logStdout(`Cancellation fee of ₱${CANCEL_FEE.toFixed(2)} applied.`);
     }
