@@ -242,24 +242,23 @@ Then run or build the APK from Android Studio.
 
 | Sign up as a Customer | Log in | Sign up as a Rider (vehicle details) |
 |---|---|---|
-| <img src="docs/screenshots/Screenshot_2026-12-18_150750.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_150743.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_150927.png" width="220"> |
+| <img src="docs/screenshots/Screenshot%202026-12-18%20150750.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20150743.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20150927.png" width="220"> |
 
 | Rider dashboard (offline) | Customer: book a ride with fare estimate | Customer: waiting for a rider |
 |---|---|---|
-| <img src="docs/screenshots/Screenshot_2026-12-18_150933.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151003.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151008.png" width="220"> |
+| <img src="docs/screenshots/Screenshot%202026-12-18%20150933.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151003.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151008.png" width="220"> |
 
 | Rider: incoming booking queue | Rider: heading to pickup (live ETA) | Rider: arrived, ready to start trip |
 |---|---|---|
-| <img src="docs/screenshots/Screenshot_2026-12-18_151015.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151033.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151050.png" width="220"> |
+| <img src="docs/screenshots/Screenshot%202026-12-18%20151015.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151033.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151050.png" width="220"> |
 
 | Customer: rider has arrived | Customer: trip in progress on the map | Rider: complete trip |
 |---|---|---|
-| <img src="docs/screenshots/Screenshot_2026-12-18_151056.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151109.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151122.png" width="220"> |
+| <img src="docs/screenshots/Screenshot%202026-12-18%20151056.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151109.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151122.png" width="220"> |
 
 | Rider: earnings and trip history | Customer: trip completed | Customer: trip history |
 |---|---|---|
-| <img src="docs/screenshots/Screenshot_2026-12-18_151128.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151133.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151139.png" width="220"> |
-
+| <img src="docs/screenshots/Screenshot%202026-12-18%20151128.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151133.png" width="220"> | <img src="docs/screenshots/Screenshot%202026-12-18%20151139.png" width="220"> |
 ## Known Limitations
 
 - **No backend or database.** Data lives in the browser's `localStorage`, so customers and riders can only interact on the same device or browser.
