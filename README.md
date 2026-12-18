@@ -281,7 +281,3 @@ Then run or build the APK from Android Studio.
 - Add an administrative dashboard and reports
 - Push notifications for booking and trip updates
 - Add automated tests for the domain classes
-
-## License
-
-This project was created for academic purposes as an Individual Capstone Project in Object-Oriented Software Development.
