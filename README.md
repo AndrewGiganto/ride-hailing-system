@@ -42,7 +42,6 @@ Booking a ride involves two people with different needs: a **customer** who want
 - Choose Motorcycle or Car
 - Live fare and distance estimate before booking
 - Live ride card: map, rider details, status steps, and ETA countdown
-- Cancel a ride (a ₱20 fee applies if a rider was already on the way)
 - Trip history
 
 **Rider**
@@ -243,23 +242,23 @@ Then run or build the APK from Android Studio.
 
 | Sign up as a Customer | Log in | Sign up as a Rider (vehicle details) |
 |---|---|---|
-| <img src="docs/screenshots/01-signup-customer.png" width="220"> | <img src="docs/screenshots/02-login.png" width="220"> | <img src="docs/screenshots/03-signup-rider.png" width="220"> |
+| <img src="docs/screenshots/Screenshot_2026-12-18_150750.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_150743.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_150927.png" width="220"> |
 
 | Rider dashboard (offline) | Customer: book a ride with fare estimate | Customer: waiting for a rider |
 |---|---|---|
-| <img src="docs/screenshots/04-rider-dashboard-offline.png" width="220"> | <img src="docs/screenshots/05-customer-book-ride.png" width="220"> | <img src="docs/screenshots/06-customer-searching.png" width="220"> |
+| <img src="docs/screenshots/Screenshot_2026-12-18_150933.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151003.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151008.png" width="220"> |
 
 | Rider: incoming booking queue | Rider: heading to pickup (live ETA) | Rider: arrived, ready to start trip |
 |---|---|---|
-| <img src="docs/screenshots/07-rider-incoming-booking.png" width="220"> | <img src="docs/screenshots/08-rider-on-the-way.png" width="220"> | <img src="docs/screenshots/09-rider-start-trip.png" width="220"> |
+| <img src="docs/screenshots/Screenshot_2026-12-18_151015.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151033.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151050.png" width="220"> |
 
 | Customer: rider has arrived | Customer: trip in progress on the map | Rider: complete trip |
 |---|---|---|
-| <img src="docs/screenshots/10-customer-rider-arrived.png" width="220"> | <img src="docs/screenshots/11-customer-trip-in-progress.png" width="220"> | <img src="docs/screenshots/12-rider-complete-trip.png" width="220"> |
+| <img src="docs/screenshots/Screenshot_2026-12-18_151056.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151109.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151122.png" width="220"> |
 
 | Rider: earnings and trip history | Customer: trip completed | Customer: trip history |
 |---|---|---|
-| <img src="docs/screenshots/13-rider-earnings-history.png" width="220"> | <img src="docs/screenshots/14-customer-trip-completed.png" width="220"> | <img src="docs/screenshots/15-customer-trip-history.png" width="220"> |
+| <img src="docs/screenshots/Screenshot_2026-12-18_151128.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151133.png" width="220"> | <img src="docs/screenshots/Screenshot_2026-12-18_151139.png" width="220"> |
 
 ## Known Limitations
 
